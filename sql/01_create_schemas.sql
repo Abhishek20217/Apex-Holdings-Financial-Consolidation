@@ -1,0 +1,5 @@
+CREATE SCHEMA Staging_Parent;
+CREATE SCHEMA Staging_Europa;
+CREATE SCHEMA Staging_Mumbai;
+CREATE SCHEMA Dim;
+CREATE SCHEMA Fact;
